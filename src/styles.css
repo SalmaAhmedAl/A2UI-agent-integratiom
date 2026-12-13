@@ -1,0 +1,158 @@
+* {
+  box-sizing: border-box;
+}
+
+:root {
+  font-family: Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  color: #19222f;
+  background: #f3f6fa;
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+body {
+  margin: 0;
+  min-width: 320px;
+  min-height: 100vh;
+}
+
+button,
+textarea {
+  font: inherit;
+}
+
+.page {
+  width: min(760px, calc(100% - 32px));
+  margin: 0 auto;
+  padding: 64px 0 40px;
+}
+
+.hero {
+  margin-bottom: 28px;
+}
+
+.eyebrow {
+  color: #5b68c8;
+  font-size: 0.75rem;
+  font-weight: 750;
+  letter-spacing: 0.12em;
+}
+
+h1 {
+  margin: 10px 0 12px;
+  font-size: clamp(2rem, 7vw, 3.2rem);
+  line-height: 1.06;
+  letter-spacing: -0.045em;
+}
+
+.intro {
+  max-width: 600px;
+  color: #526071;
+  line-height: 1.65;
+}
+
+.prompt-form {
+  display: grid;
+  gap: 12px;
+  padding: 20px;
+  border: 1px solid #dce3ed;
+  border-radius: 16px;
+  background: #fff;
+  box-shadow: 0 10px 32px rgb(34 52 82 / 6%);
+}
+
+.prompt-form label {
+  font-size: 0.9rem;
+  font-weight: 700;
+}
+
+.prompt-form textarea {
+  width: 100%;
+  resize: vertical;
+  padding: 12px 14px;
+  border: 1px solid #cbd5e1;
+  border-radius: 10px;
+  color: inherit;
+  line-height: 1.5;
+}
+
+.prompt-form textarea:focus {
+  outline: 3px solid rgb(91 104 200 / 18%);
+  border-color: #6673d1;
+}
+
+.prompt-form button {
+  justify-self: start;
+  padding: 11px 17px;
+  border: 0;
+  border-radius: 9px;
+  background: #4e5ec4;
+  color: white;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.prompt-form button:hover:not(:disabled) {
+  background: #3d4daa;
+}
+
+.prompt-form button:disabled {
+  cursor: wait;
+  opacity: 0.65;
+}
+
+.result {
+  display: grid;
+  gap: 16px;
+  margin-top: 24px;
+}
+
+.error,
+.status {
+  margin: 16px 0 0;
+  padding: 12px 14px;
+  border-radius: 10px;
+  line-height: 1.5;
+}
+
+.error {
+  background: #fff0ef;
+  color: #9a2c25;
+}
+
+.status {
+  color: #526071;
+}
+
+.wire {
+  margin-top: 24px;
+  border: 1px solid #dce3ed;
+  border-radius: 12px;
+  background: #fff;
+}
+
+.wire summary {
+  padding: 14px 16px;
+  cursor: pointer;
+  font-weight: 650;
+}
+
+.wire pre {
+  overflow-x: auto;
+  margin: 0;
+  padding: 16px;
+  border-top: 1px solid #e7ebf1;
+  background: #111827;
+  color: #e5edff;
+  font-size: 0.78rem;
+  line-height: 1.55;
+}
+
+footer {
+  margin-top: 34px;
+  color: #6a7686;
+  font-size: 0.82rem;
+  line-height: 1.6;
+}
